@@ -1,5 +1,57 @@
-# 💫 About Me:
-# Hi, I'm Abhijit Sharma 👋<br><br>Aspiring Data Scientist | Machine Learning & AI Enthusiast<br><br>🎓 B.Tech in Computer Science and Engineering (Data Science Specialization) at Quantum University, Roorkee, India.<br><br>I'm an aspiring Data Scientist with a strong interest in Machine Learning, Artificial Intelligence, Generative AI, and data-driven problem-solving. I enjoy exploring datasets, building predictive models, uncovering meaningful insights, and turning data into practical solutions.<br><br>I'm continuously strengthening my technical skills through hands-on projects, experimentation, and learning. My goal is to build reliable, practical, and impactful solutions using data science and AI.<br><br>- 🔭 **Currently working on:** Customer Churn Analysis and Prediction<br>- 🌱 **Currently learning:** Advanced Machine Learning, Deep Learning, Generative AI, and ML deployment workflows<br>- 📊 **Interested in:** Data Science, AI/ML Engineering, Predictive Analytics, and Data Analytics<br>- 🛠️ **Hands-on experience with:** Python, SQL, Data Analysis, Machine Learning, Excel, and Power BI<br>- 🎯 **Career goal:** To contribute to real-world problems as a Data Scientist or AI/ML Engineer<br>- 🤝 **Open to:** Relevant internships, entry-level opportunities, and collaborative projects<br><br>---<br><br>🧠 Technical Skills<br><br>**Programming & Data Analysis**<br>Python<br>SQL<br>NumPy<br>Pandas<br><br>**Data Visualization & Business Intelligence**<br>Matplotlib<br>Seaborn<br>Microsoft Excel<br>Power BI<br><br>**Machine Learning & AI**<br>Machine Learning<br>Scikit-learn<br>Deep Learning Fundamentals<br>- Artificial Neural Networks (ANN)<br>- Convolutional Neural Networks (CNN)<br>- Generative AI Fundamentals<br><br>**Tools & Development**<br>- Git<br>- GitHub<br>- Jupyter Notebook<br>- Visual Studio Code<br><br>**Currently Exploring**<br>- Model Evaluation and Optimization<br>Explainable AI<br>Model Deployment and APIs<br>Docker and ML CI/CD Workflows<br><br>---<br><br><br>Data preparation and exploratory analysis<br>Supervised machine learning techniques<br>Model evaluation and performance comparison<br>- Practical experimentation with predictive modeling<br><br>Tech Stack: Python, Pandas, NumPy, Scikit-learn, Matplotlib<br><br>🔗 [Explore My Repositories]https://github.com/CodeSterAbhi<br>---<br><br>📚 What I'm Working Toward<br><br>My focus is on progressing from foundational data analysis and machine learning to building complete, reproducible AI/ML solutions.<br><br>I'm particularly interested in:<br>- Developing end-to-end data science projects<br>- Building and evaluating reliable predictive models<br>- Exploring Generative AI and LLM-based applications<br>- Deploying machine learning models through APIs and containers<br>- Applying data science to practical business and real-world problems<br><br>---<br><br>🤝 Let's Connect<br><br>I'm always interested in connecting with people working in Data Science, Machine Learning, Artificial Intelligence, and Analytics.<br><br>💼 LinkedIn: [Connect with me]www.linkedin.com/in/abhijit-sharma-768b34284<br>🐙 GitHub: [Explore my work]https://github.com/CodeSterAbhi<br><br><br>---<br><br>*Learning continuously. Building practically. Improving consistently.*
+# Hi, I'm Abhijit Sharma 👋
+
+**Aspiring Data Scientist | Machine Learning & AI**
+
+🎓 B.Tech in Computer Science and Engineering (Data Science Specialization) at Quantum University, Roorkee, India.
+
+## About Me
+
+I'm a Computer Science student specializing in Data Science, with a strong interest in Machine Learning, Artificial Intelligence, Generative AI, and data-driven problem-solving.
+
+I enjoy working with datasets, performing exploratory data analysis, developing predictive models, and evaluating their performance. Through hands-on projects and experimentation, I'm continuously strengthening my technical foundations and working toward building reliable, practical AI/ML solutions.
+
+My project work focuses on data preparation, supervised machine learning, predictive modeling, model evaluation, and extracting meaningful insights from data.
+
+## Current Focus 🎯
+
+- 🔭 **Currently working on:** Chrome Plugin for YouTube video comment Sentiment Analysis.
+- 🌱 **Currently learning:** Advanced Machine Learning, AI System Design.
+- 🔍 **Currently exploring:** Explainable AI, model optimization, deployment through APIs, Docker, and ML CI/CD workflows.
+- 🤝 **Open to:** Relevant internships, entry-level opportunities, and collaborative projects in Data Science and AI/ML.
+
+## Technical Skills 🛠️
+
+**Programming & Data Handling**
+- Python, SQL, NumPy, Pandas
+
+**Data Analysis & Visualization**
+- Data Analysis, Matplotlib, Seaborn
+- Microsoft Excel, Power BI
+
+**Machine Learning & AI**
+- Machine Learning, Scikit-learn
+- Deep Learning Fundamentals: ANN, CNN
+- Generative AI Fundamentals
+
+**Development Tools**
+- Git, GitHub
+- Jupyter Notebook, Visual Studio Code
+
+## Areas of Interest 🧠
+
+- Data Science and Predictive Analytics
+- Machine Learning and AI Engineering
+- Generative AI and Emerging AI Applications
+- Data Analytics and Business Intelligence
+- Building practical, data-driven solutions
+
+## What I'm Working Toward 🚀
+
+My goal is to progress from developing individual machine learning models to building complete, reliable, and reproducible AI/ML solutions.
+
+I'm particularly focused on strengthening my ability to develop end-to-end data science projects, evaluate predictive models, explore LLM-based applications, and deploy machine learning solutions through APIs and containerized workflows.
+
+**Learning continuously. Building practically. Improving consistently.**
 
 
 🌐 Socials:
